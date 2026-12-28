@@ -63,3 +63,7 @@ The pairing page is loopback-only and protected against cross-site embedding and
 - **iOS:** source-level analysis only; no runtime iOS client was available.
 
 The endpoint, event, mapping, limitation, and verification details are in [docs/protocol-contract.md](docs/protocol-contract.md). The reports in `docs/research/` are static analyses of pinned source snapshots, not runtime captures.
+
+## License
+
+MIT © tema2637. See [LICENSE](LICENSE) for the full text and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled third-party components.
