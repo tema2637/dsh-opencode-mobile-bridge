@@ -1,0 +1,14 @@
+{
+  "version": "2.4.2",
+  "pid": 424242,
+  "hostname": "synthetic-host",
+  "urls": [
+    "http://127.0.0.1:4096"
+  ],
+  "paths": {
+    "tmp": "C:\\Users\\example\\AppData\\Local\\Temp\\opencode"
+  },
+  "capabilities": {
+    "persistentPty": true
+  }
+}

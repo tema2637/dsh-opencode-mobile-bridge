@@ -1,0 +1,4 @@
+{
+  "_tag": "UnauthorizedError",
+  "message": "Pairing link expired or already used"
+}

@@ -1,0 +1,17 @@
+# Dependencies installed at the repository root. The vendored QR encoder keeps
+# its runtime files under vendor/qrcode/node_modules and they must be tracked.
+/node_modules/
+
+# Local configuration and generated artifacts
+.env
+.env.*
+!.env.example
+*.log
+*.tgz
+test-results/
+.state/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/

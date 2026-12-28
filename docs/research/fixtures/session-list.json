@@ -1,0 +1,35 @@
+{
+  "data": [
+    {
+      "id": "ses_synthetic_0001",
+      "projectID": "prj_synthetic_0001",
+      "title": "Synthetic session",
+      "agent": "build",
+      "model": {
+        "id": "example-model",
+        "providerID": "example"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "reasoning": 0,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "time": {
+        "created": 1798500000000,
+        "updated": 1798500001000
+      },
+      "location": {
+        "directory": "C:\\work\\example"
+      }
+    }
+  ],
+  "cursor": {
+    "previous": "synthetic-opaque-previous",
+    "next": "synthetic-opaque-next"
+  }
+}

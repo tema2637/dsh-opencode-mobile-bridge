@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Мост OpenCode Mobile",
+    "description": "Локальный API OpenCode V2 и страница спаривания для подключения мобильных приложений OpenCode Mobile на Android и iOS к сессиям, моделям и агентам DeepSeek Harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

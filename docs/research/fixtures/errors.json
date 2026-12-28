@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "description": "Collection of wire error bodies; this file is not itself an API response.",
+  "examples": {
+    "unauthorized": {
+      "status": 401,
+      "body": {
+        "_tag": "UnauthorizedError",
+        "message": "Authentication required"
+      }
+    },
+    "forbidden": {
+      "status": 403,
+      "body": {
+        "_tag": "ForbiddenError",
+        "message": "Cross-site requests to the API are not allowed"
+      }
+    },
+    "invalidCursorOrder": {
+      "status": 400,
+      "body": {
+        "_tag": "InvalidCursorError",
+        "message": "Cursor cannot be combined with order"
+      }
+    },
+    "invalidCursor": {
+      "status": 400,
+      "body": {
+        "_tag": "InvalidCursorError",
+        "message": "Invalid cursor"
+      }
+    },
+    "sessionNotFound": {
+      "status": 404,
+      "body": {
+        "_tag": "SessionNotFoundError",
+        "sessionID": "ses_synthetic_0001",
+        "message": "Session not found"
+      }
+    },
+    "conflict": {
+      "status": 409,
+      "body": {
+        "_tag": "ConflictError",
+        "message": "Message ID is already used by another item",
+        "resource": "msg_synthetic_user_0001"
+      }
+    }
+  }
+}

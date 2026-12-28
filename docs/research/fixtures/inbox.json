@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "id": "msg_synthetic_queued_0002",
+      "sessionID": "ses_synthetic_0001",
+      "time": {
+        "created": 1798500001100
+      },
+      "type": "user",
+      "payload": {
+        "text": "Этот запрос ждёт в очереди"
+      },
+      "delivery": "queue"
+    }
+  ]
+}

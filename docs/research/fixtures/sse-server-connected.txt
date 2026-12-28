@@ -1,0 +1,5 @@
+: synthetic source-derived fixture; not a live capture
+data: {"id":"evt_synthetic_0001","type":"server.connected","data":{}}
+
+: heartbeat
+

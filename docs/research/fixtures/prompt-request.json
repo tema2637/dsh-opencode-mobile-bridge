@@ -1,0 +1,9 @@
+{
+  "id": "msg_synthetic_user_0001",
+  "text": "Привет",
+  "files": [],
+  "metadata": {
+    "synthetic": true
+  },
+  "delivery": "steer"
+}

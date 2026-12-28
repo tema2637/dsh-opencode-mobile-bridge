@@ -1,0 +1,44 @@
+{
+  "name": "@local/opencode-mobile-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenCode Mobile V2 bridge for DeepSeek Harness sessions.",
+  "homepage": "https://github.com/tema2637/dsh-opencode-mobile-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/tema2637/dsh-opencode-mobile-bridge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tema2637/dsh-opencode-mobile-bridge.git"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "vendor",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "docs/protocol-contract.md",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check src/wire.js && node --check src/pairing.js && node --check src/bridge.js && node --check scripts/opentunnel-publish.mjs",
+    "test": "node --test test/bridge.test.js",
+    "tunnel": "node scripts/opentunnel-publish.mjs"
+  }
+}

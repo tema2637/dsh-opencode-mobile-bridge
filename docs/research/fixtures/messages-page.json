@@ -1,0 +1,59 @@
+{
+  "data": [
+    {
+      "id": "msg_synthetic_idle_0001",
+      "time": {
+        "created": 1798500000900
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    },
+    {
+      "id": "msg_synthetic_assistant_0001",
+      "time": {
+        "created": 1798500000200,
+        "firstToken": 1798500000220,
+        "completed": 1798500000800
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "example-model",
+        "providerID": "example"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Привет! Это синтетический ответ."
+        }
+      ],
+      "finish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 12,
+        "output": 5,
+        "reasoning": 0,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_synthetic_user_0001",
+      "time": {
+        "created": 1798500000100
+      },
+      "type": "user",
+      "text": "Привет",
+      "files": [],
+      "metadata": {
+        "synthetic": true
+      }
+    }
+  ],
+  "cursor": {
+    "previous": "synthetic-opaque-previous",
+    "next": "synthetic-opaque-next"
+  }
+}

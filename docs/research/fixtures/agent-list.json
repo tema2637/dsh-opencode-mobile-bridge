@@ -1,0 +1,19 @@
+{
+  "location": {
+    "directory": "C:\\work\\example"
+  },
+  "data": [
+    {
+      "id": "build",
+      "name": "Build",
+      "request": {
+        "settings": {},
+        "headers": {},
+        "body": {}
+      },
+      "mode": "primary",
+      "hidden": false,
+      "permissions": []
+    }
+  ]
+}

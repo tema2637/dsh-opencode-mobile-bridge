@@ -1,0 +1,18 @@
+{
+  "data": {
+    "id": "msg_synthetic_user_0001",
+    "sessionID": "ses_synthetic_0001",
+    "time": {
+      "created": 1798500000100
+    },
+    "type": "user",
+    "payload": {
+      "text": "Привет",
+      "files": [],
+      "metadata": {
+        "synthetic": true
+      }
+    },
+    "delivery": "steer"
+  }
+}

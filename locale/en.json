@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenCode Mobile bridge",
+    "description": "Local OpenCode V2 API and pairing page that connect the Android and iOS OpenCode Mobile apps to DeepSeek Harness sessions, models, and agents.",
+    "detail": "docs/DETAIL.md"
+  }
+}

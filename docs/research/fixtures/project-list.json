@@ -1,0 +1,13 @@
+[
+  {
+    "id": "prj_synthetic_0001",
+    "canonical": "C:\\work\\example",
+    "name": "Example Project",
+    "time": {
+      "created": 1798499990000,
+      "updated": 1798499995000,
+      "active": 1798499995000
+    },
+    "sandboxes": []
+  }
+]

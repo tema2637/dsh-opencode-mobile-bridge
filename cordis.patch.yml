@@ -1,0 +1,16 @@
+- insert:
+    - id: opencode-mobile-bridge
+      name: '@local/opencode-mobile-bridge'
+      config:
+        host: '0.0.0.0'
+        port: 4096
+        adminPort: 4196
+        publicUrl: ''
+        advertiseUrls: []
+        name: 'DSH OpenCode bridge'
+        defaultDirectory: ''
+        pairingTtlSeconds: 300
+        tokenTtlDays: 365
+        maxBodyBytes: 67108864
+        pollIntervalMs: 2000
+        heartbeatMs: 10000

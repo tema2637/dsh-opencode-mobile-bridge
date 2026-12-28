@@ -1,0 +1,9 @@
+: synthetic source-derived fixture; catalog events carry top-level location for the mobile client
+data: {"id":"evt_synthetic_0200","created":1798500001000,"type":"agent.updated","location":{"directory":"C:\\work\\example"},"data":{}}
+
+data: {"id":"evt_synthetic_0201","created":1798500001001,"type":"model.updated","location":{"directory":"C:\\work\\example"},"data":{}}
+
+data: {"id":"evt_synthetic_0202","created":1798500001002,"type":"provider.updated","location":{"directory":"C:\\work\\example"},"data":{}}
+
+: heartbeat
+

@@ -1,0 +1,34 @@
+{
+  "location": {
+    "directory": "C:\\work\\example"
+  },
+  "data": [
+    {
+      "id": "example-model",
+      "modelID": "example-model",
+      "providerID": "example",
+      "name": "Example Model",
+      "capabilities": {
+        "tools": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "variants": [],
+      "time": {
+        "released": 1798499900000
+      },
+      "cost": [],
+      "status": "active",
+      "enabled": true,
+      "limit": {
+        "context": 128000,
+        "output": 8192
+      }
+    }
+  ]
+}

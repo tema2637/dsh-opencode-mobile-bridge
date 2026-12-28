@@ -1,0 +1,14 @@
+{
+  "location": {
+    "directory": "C:\\work\\example"
+  },
+  "data": [
+    {
+      "id": "example-skill",
+      "name": "Example Skill",
+      "description": "Synthetic example skill",
+      "path": "C:\\work\\example\\.opencode\\skills\\example\\SKILL.md",
+      "content": "# Example Skill\n\nSynthetic content.\n"
+    }
+  ]
+}
